@@ -1,0 +1,112 @@
+{% extends "base.html" %}
+{% block title %}搜索结果 · NKU Web Search{% endblock %}
+{% block content %}
+<form action="/search" method="get" class="mini-search">
+  <input name="q" value="{{ q }}" required>
+  <select name="query_type">
+    <option value="normal" {% if query_type == 'normal' %}selected{% endif %}>普通</option>
+    <option value="phrase" {% if query_type == 'phrase' %}selected{% endif %}>短语</option>
+    <option value="wildcard" {% if query_type == 'wildcard' %}selected{% endif %}>通配</option>
+    <option value="document" {% if query_type == 'document' %}selected{% endif %}>文档</option>
+  </select>
+  <input name="site" value="{{ site }}" placeholder="站点筛选">
+  <select name="doc_type">
+    <option value="">不限类型</option>
+    {% for t in ['html','pdf','doc','docx','xls','xlsx'] %}
+      <option value="{{ t }}" {% if doc_type == t %}selected{% endif %}>{{ t }}</option>
+    {% endfor %}
+  </select>
+  <button type="submit">搜索</button>
+</form>
+
+{% if error %}
+  <p class="error">{{ error }}</p>
+{% else %}
+  <p class="summary">找到 {{ payload.total }} 条结果。当前采用 BM25 召回，并结合标题、锚文本、正文、链接、时效、分类和用户画像做二阶段重排。</p>
+  {% if payload.route %}
+    <p class="summary">
+      路由意图：<strong>{{ payload.route.intent }}</strong>
+      · 权重 bm25={{ "%.2f"|format(payload.route.bm25_weight) }}
+      title={{ "%.2f"|format(payload.route.title_weight) }}
+      anchor={{ "%.2f"|format(payload.route.anchor_weight) }}
+      content={{ "%.2f"|format(payload.route.content_weight) }}
+      category={{ "%.2f"|format(payload.route.category_weight) }}
+      freshness={{ "%.2f"|format(payload.route.freshness_weight) }}
+      personal={{ "%.2f"|format(payload.route.personal_weight) }}
+    </p>
+  {% endif %}
+  {% if payload.expanded_terms %}
+    <p class="summary">
+      查询扩展：
+      {% for item in payload.expanded_terms %}
+        <span class="tag">{{ item.term }} {{ "%.2f"|format(item.weight) }}</span>
+      {% endfor %}
+    </p>
+  {% endif %}
+  <div class="results">
+  {% for item in payload.results %}
+    <article class="result">
+      <h2>
+        <a href="/click?url={{ item.url|urlquote }}&q={{ q|urlquote }}&rank={{ loop.index }}&title={{ item.plain_title|urlquote }}" target="_blank">{{ item.title|safe }}</a>
+      </h2>
+      <div class="meta">
+        <span>来源：{{ item.site }}</span>
+        <span>类型：{{ item.doc_type|upper }}</span>
+        <span>分类：{{ item.category }}</span>
+        <span>时间：{{ item.publish_time or item.crawled_at or '未知' }}</span>
+        <span>综合分 {{ "%.3f"|format(item.final_score) }}</span>
+        <span>画像分 {{ "%.2f"|format(item.user_interest_score) }}</span>
+      </div>
+      <p class="snippet">{{ item.snippet|safe }}</p>
+      <details class="score-explain">
+        <summary>排序解释</summary>
+        <div class="explain-tags">
+          {% for reason in item.explain %}
+            <span>{{ reason }}</span>
+          {% endfor %}
+        </div>
+        <div class="score-detail">
+          <span>bm25={{ item.score_detail.bm25_score }}</span>
+          <span>title={{ item.score_detail.title_match_score }}</span>
+          <span>anchor={{ item.score_detail.anchor_match_score }}</span>
+          <span>content={{ item.score_detail.content_match_score }}</span>
+          <span>link={{ item.score_detail.link_score }}</span>
+          <span>fresh={{ item.score_detail.freshness_score }}</span>
+          <span>category={{ item.score_detail.category_match_score }}</span>
+          <span>profile={{ item.score_detail.user_profile_score }}</span>
+          <span>click={{ item.score_detail.click_prior_score }}</span>
+          <span>final={{ item.score_detail.final_score }}</span>
+        </div>
+      </details>
+      <div class="actions">
+        <a href="{{ item.url }}" target="_blank">{{ item.url }}</a>
+        {% if item.doc_type == 'html' and item.snapshot_path %}
+          <a class="button-link" href="/snapshot?path={{ item.snapshot_path|urlquote }}&url={{ item.url|urlquote }}&crawled_at={{ item.crawled_at|urlquote }}">网页快照</a>
+        {% endif %}
+        {% if item.source_page %}
+          <span>来源页面：{{ item.source_page }}</span>
+        {% endif %}
+      </div>
+      <details data-url="{{ item.url }}">
+        <summary>相关推荐</summary>
+        <div class="related">加载中...</div>
+      </details>
+    </article>
+  {% endfor %}
+  </div>
+{% endif %}
+<script>
+document.querySelectorAll('details[data-url]').forEach(el => {
+  el.addEventListener('toggle', async () => {
+    if (!el.open || el.dataset.loaded) return;
+    const res = await fetch('/api/recommend?url=' + encodeURIComponent(el.dataset.url));
+    const data = await res.json();
+    const box = el.querySelector('.related');
+    box.innerHTML = data.recommendations.length
+      ? data.recommendations.map(r => `<a href="/search?q=${encodeURIComponent(r.title)}">${r.title}</a>`).join('')
+      : '暂无相关推荐';
+    el.dataset.loaded = '1';
+  });
+});
+</script>
+{% endblock %}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}南开大学校内资源搜索引擎{% endblock %}</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">南开大学校内资源搜索引擎</a>
+    <nav>
+      <a href="/">搜索</a>
+      <a href="/popular">热门搜索</a>
+      {% if user %}
+        <a href="/history">我的历史</a>
+        <span class="user">{{ user.username }} · {{ user.interests }}</span>
+        <a href="/logout">退出</a>
+      {% else %}
+        <a href="/login">登录</a>
+        <a class="primary-link" href="/register">注册</a>
+      {% endif %}
+    </nav>
+  </header>
+  <main class="container">
+    {% block content %}{% endblock %}
+  </main>
+</body>
+</html>

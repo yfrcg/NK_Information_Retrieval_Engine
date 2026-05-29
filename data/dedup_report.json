@@ -1,0 +1,10 @@
+{
+  "input_path": "D:\\WorkStation\\信息检索原理\\hw4\\data\\pages.jsonl",
+  "output_path": "D:\\WorkStation\\信息检索原理\\hw4\\data\\pages_dedup.jsonl",
+  "input_count": 102178,
+  "output_count": 47615,
+  "removed_total": 54563,
+  "removed_by_url": 2228,
+  "removed_by_title": 51409,
+  "removed_by_content_hash": 926
+}

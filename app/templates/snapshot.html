@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}网页快照 · NKU Web Search{% endblock %}
+{% block content %}
+<h1>网页快照</h1>
+<p class="summary">原 URL：<a href="{{ url }}" target="_blank">{{ url }}</a>；抓取时间：{{ crawled_at }}</p>
+{% if error %}
+  <p class="error">{{ error }}</p>
+{% else %}
+  <iframe class="snapshot" srcdoc="{{ content|e }}"></iframe>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block title %}首页 · NKU Web Search{% endblock %}
+{% block content %}
+<section class="search-panel">
+  <h1>南开大学公开信息资源垂直搜索引擎</h1>
+  <form action="/search" method="get" class="search-form">
+    <input id="q" name="q" type="search" placeholder="输入关键词，例如 实验室、奖学金、招生" autocomplete="off" required>
+    <button type="submit">搜索</button>
+    <div id="suggestions" class="suggestions"></div>
+    <div class="filters">
+      <label>查询类型
+        <select name="query_type">
+          <option value="normal">普通查询</option>
+          <option value="phrase">短语查询</option>
+          <option value="wildcard">通配查询</option>
+          <option value="document">文档查询</option>
+        </select>
+      </label>
+      <label>站点
+        <input name="site" placeholder="news.nankai.edu.cn">
+      </label>
+      <label>文档类型
+        <select name="doc_type">
+          <option value="">不限</option>
+          <option value="html">网页</option>
+          <option value="pdf">PDF</option>
+          <option value="doc">DOC</option>
+          <option value="docx">DOCX</option>
+          <option value="xls">XLS</option>
+          <option value="xlsx">XLSX</option>
+        </select>
+      </label>
+    </div>
+  </form>
+  {% if not es_ok %}
+    <p class="error">Elasticsearch 当前不可用。请先运行 <code>docker compose up -d</code>，再运行建索引和批量索引脚本。</p>
+  {% endif %}
+</section>
+<section class="quick">
+  <a href="/search?q=实验室">实验室</a>
+  <a href="/search?q=%22南开大学%22&query_type=phrase">"南开大学"</a>
+  <a href="/search?q=温*&query_type=wildcard">温*</a>
+  <a href="/search?q=奖学金&query_type=document">奖学金文档</a>
+</section>
+<script>
+const input = document.getElementById('q');
+const box = document.getElementById('suggestions');
+input.addEventListener('input', async () => {
+  const q = input.value.trim();
+  if (!q) { box.innerHTML = ''; return; }
+  const res = await fetch('/api/suggest?q=' + encodeURIComponent(q));
+  const data = await res.json();
+  box.innerHTML = data.suggestions.map(s => `<a href="/search?q=${encodeURIComponent(s)}">${s}</a>`).join('');
+});
+</script>
+{% endblock %}

@@ -1,0 +1,2697 @@
+{
+  "summary": {
+    "bm25_only": {
+      "query_count": 10,
+      "precision_at_5": 0.94,
+      "precision_at_10": 0.87,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.9126,
+      "avg_response_ms": 249.74,
+      "avg_result_count": 4287.2
+    },
+    "expansion": {
+      "query_count": 10,
+      "precision_at_5": 0.98,
+      "precision_at_10": 0.95,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.914,
+      "avg_response_ms": 159.51,
+      "avg_result_count": 5817.5
+    },
+    "rerank": {
+      "query_count": 10,
+      "precision_at_5": 0.98,
+      "precision_at_10": 0.97,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.932,
+      "avg_response_ms": 150.8,
+      "avg_result_count": 5817.5
+    },
+    "rerank_plus_category": {
+      "query_count": 10,
+      "precision_at_5": 0.98,
+      "precision_at_10": 0.98,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.9504,
+      "avg_response_ms": 143.71,
+      "avg_result_count": 5817.5
+    },
+    "rerank_plus_personal": {
+      "query_count": 10,
+      "precision_at_5": 0.98,
+      "precision_at_10": 0.98,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.9422,
+      "avg_response_ms": 596.55,
+      "avg_result_count": 5817.5
+    }
+  },
+  "details": [
+    {
+      "mode": "bm25_only",
+      "query": "实验室",
+      "category": "research",
+      "manual_relevant_keywords": [
+        "实验室",
+        "科研",
+        "平台",
+        "研究"
+      ],
+      "expanded_terms": [],
+      "route": {
+        "intent": "person_org",
+        "bm25_weight": 0.5,
+        "title_weight": 0.18,
+        "anchor_weight": 0.08,
+        "content_weight": 0.1,
+        "link_weight": 0.04,
+        "freshness_weight": 0.03,
+        "personal_weight": 0.03,
+        "category_weight": 0.04
+      },
+      "result_count": 6527,
+      "returned_count": 10,
+      "response_ms": 848.12,
+      "top_titles": [
+        "重点实验室年报",
+        "国家重点实验室",
+        "教育部重点实验室",
+        "天津市重点实验室",
+        "计算机视觉实验室"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.9929,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "bm25_only",
+      "query": "奖学金",
+      "category": "academic",
+      "manual_relevant_keywords": [
+        "奖学金",
+        "资助",
+        "助学金",
+        "评定"
+      ],
+      "expanded_terms": [],
+      "route": {
+        "intent": "exact",
+        "bm25_weight": 0.58,
+        "title_weight": 0.2,
+        "anchor_weight": 0.08,
+        "content_weight": 0.05,
+        "link_weight": 0.03,
+        "freshness_weight": 0.02,
+        "personal_weight": 0.02,
+        "category_weight": 0.02
+      },
+      "result_count": 1612,
+      "returned_count": 10,
+      "response_ms": 552.31,
+      "top_titles": [
+        "【通知】2019年京都大学留学暨日本政府奖学金、百贤奖学金说明会",
+        "奖学金评审名单.xlsx",
+        "数学科学学院举办“悟空专项奖学奖教金”颁奖会-综合新闻-南开大学",
+        "第二十一届叶氏驼庵奖学金、第十三届蔡章阁奖助学金颁发-南开要闻-南开大学",
+        "德国名校冬季课堂奖学金项目"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.7666,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "bm25_only",
+      "query": "人工智能",
+      "category": "research",
+      "manual_relevant_keywords": [
+        "人工智能",
+        "智能科学",
+        "机器学习",
+        "计算机"
+      ],
+      "expanded_terms": [],
+      "route": {
+        "intent": "exact",
+        "bm25_weight": 0.58,
+        "title_weight": 0.2,
+        "anchor_weight": 0.08,
+        "content_weight": 0.05,
+        "link_weight": 0.03,
+        "freshness_weight": 0.02,
+        "personal_weight": 0.02,
+        "category_weight": 0.02
+      },
+      "result_count": 1903,
+      "returned_count": 10,
+      "response_ms": 360.18,
+      "top_titles": [
+        "人工智能学院|南开大学本科招生网",
+        "中国新一代人工智能发展战略研究院",
+        "南开大学本科教学人工智能工具使用规范（试行）",
+        "【关注天开园】人工智能赋能新型工业化研讨会举办-南开要闻-南开大学",
+        "计算机学院人工智能实验室开放日通知（第12批）"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.7827,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "bm25_only",
+      "query": "招生",
+      "category": "admission",
+      "manual_relevant_keywords": [
+        "招生",
+        "本科招生",
+        "研究生招生",
+        "录取"
+      ],
+      "expanded_terms": [],
+      "route": {
+        "intent": "admission",
+        "bm25_weight": 0.5,
+        "title_weight": 0.18,
+        "anchor_weight": 0.08,
+        "content_weight": 0.1,
+        "link_weight": 0.03,
+        "freshness_weight": 0.04,
+        "personal_weight": 0.03,
+        "category_weight": 0.04
+      },
+      "result_count": 7604,
+      "returned_count": 10,
+      "response_ms": 130.16,
+      "top_titles": [
+        "研究生招生",
+        "本科生招生",
+        "招生政策|南开大学本科招生网",
+        "招生动态|南开大学本科招生网",
+        "联系招生组|南开大学本科招生网"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.8134,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "bm25_only",
+      "query": "研究生",
+      "category": "academic",
+      "manual_relevant_keywords": [
+        "研究生",
+        "硕士",
+        "博士",
+        "培养"
+      ],
+      "expanded_terms": [],
+      "route": {
+        "intent": "admission",
+        "bm25_weight": 0.5,
+        "title_weight": 0.18,
+        "anchor_weight": 0.08,
+        "content_weight": 0.1,
+        "link_weight": 0.03,
+        "freshness_weight": 0.04,
+        "personal_weight": 0.03,
+        "category_weight": 0.04
+      },
+      "result_count": 7869,
+      "returned_count": 10,
+      "response_ms": 179.25,
+      "top_titles": [
+        "研究生招生",
+        "研究生教育",
+        "研究生教学",
+        "推免研究生",
+        "研究生培养"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.9643,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "bm25_only",
+      "query": "图书馆",
+      "category": "library",
+      "manual_relevant_keywords": [
+        "图书馆",
+        "数据库",
+        "电子资源",
+        "借阅"
+      ],
+      "expanded_terms": [],
+      "route": {
+        "intent": "exact",
+        "bm25_weight": 0.58,
+        "title_weight": 0.2,
+        "anchor_weight": 0.08,
+        "content_weight": 0.05,
+        "link_weight": 0.03,
+        "freshness_weight": 0.02,
+        "personal_weight": 0.02,
+        "category_weight": 0.02
+      },
+      "result_count": 899,
+      "returned_count": 10,
+      "response_ms": 95.64,
+      "top_titles": [
+        "图书馆概况",
+        "南开大学图书馆",
+        "天津大学图书馆来我校图书馆调研交流-综合新闻-南开大学",
+        "南开大学图书馆赴北京大学调研知识产权与智慧图书馆建设",
+        "【组图】图书馆|南开大学本科招生网"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.9843,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "bm25_only",
+      "query": "教务",
+      "category": "academic",
+      "manual_relevant_keywords": [
+        "教务",
+        "选课",
+        "考试",
+        "本科"
+      ],
+      "expanded_terms": [],
+      "route": {
+        "intent": "exact",
+        "bm25_weight": 0.58,
+        "title_weight": 0.2,
+        "anchor_weight": 0.08,
+        "content_weight": 0.05,
+        "link_weight": 0.03,
+        "freshness_weight": 0.02,
+        "personal_weight": 0.02,
+        "category_weight": 0.02
+      },
+      "result_count": 4478,
+      "returned_count": 10,
+      "response_ms": 70.32,
+      "top_titles": [
+        "教务部",
+        "教务通知",
+        "教务部简介",
+        "生科院“AI教务助手”上线试运行-综合新闻-南开大学",
+        "微言教育：教育部直属高校开展深入贯彻中央八项规定精神学习教育：以过硬作风服务教育强国建设大局-媒体南开-南开大学"
+      ],
+      "precision_at_5": 0.8,
+      "precision_at_10": 0.5,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.9962,
+      "top5_hits": 4,
+      "top10_hits": 5
+    },
+    {
+      "mode": "bm25_only",
+      "query": "计算机",
+      "category": "department",
+      "manual_relevant_keywords": [
+        "计算机",
+        "软件工程",
+        "人工智能",
+        "信息"
+      ],
+      "expanded_terms": [],
+      "route": {
+        "intent": "exact",
+        "bm25_weight": 0.58,
+        "title_weight": 0.2,
+        "anchor_weight": 0.08,
+        "content_weight": 0.05,
+        "link_weight": 0.03,
+        "freshness_weight": 0.02,
+        "personal_weight": 0.02,
+        "category_weight": 0.02
+      },
+      "result_count": 1470,
+      "returned_count": 10,
+      "response_ms": 104.64,
+      "top_titles": [
+        "计算机学院主页",
+        "计算机视觉实验室",
+        "计算机科学与技术系",
+        "计算机学院|南开大学本科招生网",
+        "计算机学院人工智能实验室开放日通知（第12批）"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 0.9,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.9972,
+      "top5_hits": 5,
+      "top10_hits": 9
+    },
+    {
+      "mode": "bm25_only",
+      "query": "推免",
+      "category": "admission",
+      "manual_relevant_keywords": [
+        "推免",
+        "保研",
+        "推荐免试",
+        "研究生招生"
+      ],
+      "expanded_terms": [],
+      "route": {
+        "intent": "admission",
+        "bm25_weight": 0.5,
+        "title_weight": 0.18,
+        "anchor_weight": 0.08,
+        "content_weight": 0.1,
+        "link_weight": 0.03,
+        "freshness_weight": 0.04,
+        "personal_weight": 0.03,
+        "category_weight": 0.04
+      },
+      "result_count": 5677,
+      "returned_count": 10,
+      "response_ms": 78.8,
+      "top_titles": [
+        "推免研究生",
+        "材料学院2022级推免特殊学术专长成果鉴定结果公示",
+        "物理科学学院举行师生线上交流日 聚焦考研推免-多彩校园-南开大学",
+        "2026年材料科学与工程学院推荐优秀应届本科毕业生免试攻读研究生工作细则公示",
+        "第二届天津免疫学前沿论坛暨天津市免疫学会2024年学术年会举办-综合新闻-南开大学"
+      ],
+      "precision_at_5": 0.6,
+      "precision_at_10": 0.3,
+      "mrr": 1.0,
+      "ndcg_at_10": 1.0,
+      "top5_hits": 3,
+      "top10_hits": 3
+    },
+    {
+      "mode": "bm25_only",
+      "query": "就业",
+      "category": "employment",
+      "manual_relevant_keywords": [
+        "就业",
+        "招聘",
+        "就业指导",
+        "校园招聘"
+      ],
+      "expanded_terms": [],
+      "route": {
+        "intent": "exact",
+        "bm25_weight": 0.58,
+        "title_weight": 0.2,
+        "anchor_weight": 0.08,
+        "content_weight": 0.05,
+        "link_weight": 0.03,
+        "freshness_weight": 0.02,
+        "personal_weight": 0.02,
+        "category_weight": 0.02
+      },
+      "result_count": 4833,
+      "returned_count": 10,
+      "response_ms": 78.01,
+      "top_titles": [
+        "就业创业",
+        "就业服务",
+        "就业政策|南开大学学生就业指导中心",
+        "2027届毕业生就业信息飞书群",
+        "企业主页|南开大学学生就业指导中心代发|南开大学学生就业指导中心"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.8283,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "expansion",
+      "query": "实验室",
+      "category": "research",
+      "manual_relevant_keywords": [
+        "实验室",
+        "科研",
+        "平台",
+        "研究"
+      ],
+      "expanded_terms": [
+        {
+          "term": "科研平台",
+          "weight": 0.55
+        },
+        {
+          "term": "安全培训",
+          "weight": 0.55
+        },
+        {
+          "term": "开放日",
+          "weight": 0.45
+        }
+      ],
+      "route": {
+        "intent": "person_org",
+        "bm25_weight": 0.5,
+        "title_weight": 0.18,
+        "anchor_weight": 0.08,
+        "content_weight": 0.1,
+        "link_weight": 0.04,
+        "freshness_weight": 0.03,
+        "personal_weight": 0.03,
+        "category_weight": 0.04
+      },
+      "result_count": 8362,
+      "returned_count": 10,
+      "response_ms": 146.72,
+      "top_titles": [
+        "南开大学实验室设备处",
+        "重点实验室年报",
+        "南开大学实验室安全手册.pdf",
+        "国家重点实验室",
+        "教育部重点实验室"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.8538,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "expansion",
+      "query": "奖学金",
+      "category": "academic",
+      "manual_relevant_keywords": [
+        "奖学金",
+        "资助",
+        "助学金",
+        "评定"
+      ],
+      "expanded_terms": [
+        {
+          "term": "助学金",
+          "weight": 0.6
+        },
+        {
+          "term": "资助",
+          "weight": 0.5
+        },
+        {
+          "term": "评定",
+          "weight": 0.55
+        },
+        {
+          "term": "评审",
+          "weight": 0.65
+        }
+      ],
+      "route": {
+        "intent": "exact",
+        "bm25_weight": 0.58,
+        "title_weight": 0.2,
+        "anchor_weight": 0.08,
+        "content_weight": 0.05,
+        "link_weight": 0.03,
+        "freshness_weight": 0.02,
+        "personal_weight": 0.02,
+        "category_weight": 0.02
+      },
+      "result_count": 3996,
+      "returned_count": 10,
+      "response_ms": 134.53,
+      "top_titles": [
+        "奖学金评审名单.xlsx",
+        "【通知】南开大学本科生海外学习奖学金寒假项目资助办法",
+        "第二十一届叶氏驼庵奖学金、第十三届蔡章阁奖助学金颁发-南开要闻-南开大学",
+        "【通知】2019年京都大学留学暨日本政府奖学金、百贤奖学金说明会",
+        "研究生国家奖学金评审工作通知（第16批）"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.7827,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "expansion",
+      "query": "人工智能",
+      "category": "research",
+      "manual_relevant_keywords": [
+        "人工智能",
+        "智能科学",
+        "机器学习",
+        "计算机"
+      ],
+      "expanded_terms": [
+        {
+          "term": "智能科学",
+          "weight": 0.65
+        },
+        {
+          "term": "机器学习",
+          "weight": 0.7
+        },
+        {
+          "term": "计算机",
+          "weight": 0.55
+        },
+        {
+          "term": "软件工程",
+          "weight": 0.55
+        },
+        {
+          "term": "信息检索",
+          "weight": 0.6
+        }
+      ],
+      "route": {
+        "intent": "exact",
+        "bm25_weight": 0.58,
+        "title_weight": 0.2,
+        "anchor_weight": 0.08,
+        "content_weight": 0.05,
+        "link_weight": 0.03,
+        "freshness_weight": 0.02,
+        "personal_weight": 0.02,
+        "category_weight": 0.02
+      },
+      "result_count": 3030,
+      "returned_count": 10,
+      "response_ms": 240.65,
+      "top_titles": [
+        "人工智能学院|南开大学本科招生网",
+        "南开大学本科教学人工智能工具使用规范（试行）",
+        "【关注天开园】人工智能赋能新型工业化研讨会举办-南开要闻-南开大学",
+        "计算机学院人工智能实验室开放日通知（第12批）",
+        "计算机学院人工智能实验室开放日通知（第2批）"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 1.0,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "expansion",
+      "query": "招生",
+      "category": "admission",
+      "manual_relevant_keywords": [
+        "招生",
+        "本科招生",
+        "研究生招生",
+        "录取"
+      ],
+      "expanded_terms": [
+        {
+          "term": "本科招生",
+          "weight": 0.75
+        },
+        {
+          "term": "研究生招生",
+          "weight": 0.75
+        },
+        {
+          "term": "录取",
+          "weight": 0.55
+        }
+      ],
+      "route": {
+        "intent": "admission",
+        "bm25_weight": 0.5,
+        "title_weight": 0.18,
+        "anchor_weight": 0.08,
+        "content_weight": 0.1,
+        "link_weight": 0.03,
+        "freshness_weight": 0.04,
+        "personal_weight": 0.03,
+        "category_weight": 0.04
+      },
+      "result_count": 8186,
+      "returned_count": 10,
+      "response_ms": 146.94,
+      "top_titles": [
+        "本科生招生",
+        "研究生招生",
+        "招生动态|南开大学本科招生网",
+        "招生政策|南开大学本科招生网",
+        "联系招生组|南开大学本科招生网"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.817,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "expansion",
+      "query": "研究生",
+      "category": "academic",
+      "manual_relevant_keywords": [
+        "研究生",
+        "硕士",
+        "博士",
+        "培养"
+      ],
+      "expanded_terms": [
+        {
+          "term": "硕士",
+          "weight": 0.55
+        },
+        {
+          "term": "博士",
+          "weight": 0.55
+        },
+        {
+          "term": "培养",
+          "weight": 0.45
+        },
+        {
+          "term": "学位",
+          "weight": 0.5
+        },
+        {
+          "term": "保研",
+          "weight": 0.55
+        },
+        {
+          "term": "推免",
+          "weight": 0.8
+        }
+      ],
+      "route": {
+        "intent": "admission",
+        "bm25_weight": 0.5,
+        "title_weight": 0.18,
+        "anchor_weight": 0.08,
+        "content_weight": 0.1,
+        "link_weight": 0.03,
+        "freshness_weight": 0.04,
+        "personal_weight": 0.03,
+        "category_weight": 0.04
+      },
+      "result_count": 8440,
+      "returned_count": 10,
+      "response_ms": 159.82,
+      "top_titles": [
+        "博士研究生",
+        "研究生培养",
+        "研究生招生",
+        "研究生教育",
+        "研究生教学"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.9813,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "expansion",
+      "query": "图书馆",
+      "category": "library",
+      "manual_relevant_keywords": [
+        "图书馆",
+        "数据库",
+        "电子资源",
+        "借阅"
+      ],
+      "expanded_terms": [
+        {
+          "term": "电子资源",
+          "weight": 0.65
+        },
+        {
+          "term": "数据库",
+          "weight": 0.65
+        },
+        {
+          "term": "借阅",
+          "weight": 0.55
+        },
+        {
+          "term": "培训",
+          "weight": 0.45
+        }
+      ],
+      "route": {
+        "intent": "exact",
+        "bm25_weight": 0.58,
+        "title_weight": 0.2,
+        "anchor_weight": 0.08,
+        "content_weight": 0.05,
+        "link_weight": 0.03,
+        "freshness_weight": 0.02,
+        "personal_weight": 0.02,
+        "category_weight": 0.02
+      },
+      "result_count": 2746,
+      "returned_count": 10,
+      "response_ms": 108.48,
+      "top_titles": [
+        "图书馆数据库培训和电子资源使用说明（第19批）",
+        "图书馆数据库培训和电子资源使用说明（第29批）",
+        "图书馆数据库培训和电子资源使用说明（第9批）",
+        "图书馆概况",
+        "南开大学图书馆"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.9907,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "expansion",
+      "query": "教务",
+      "category": "academic",
+      "manual_relevant_keywords": [
+        "教务",
+        "选课",
+        "考试",
+        "本科"
+      ],
+      "expanded_terms": [
+        {
+          "term": "选课",
+          "weight": 0.65
+        },
+        {
+          "term": "考试",
+          "weight": 0.6
+        },
+        {
+          "term": "本科",
+          "weight": 0.5
+        },
+        {
+          "term": "培养方案",
+          "weight": 0.55
+        }
+      ],
+      "route": {
+        "intent": "exact",
+        "bm25_weight": 0.58,
+        "title_weight": 0.2,
+        "anchor_weight": 0.08,
+        "content_weight": 0.05,
+        "link_weight": 0.03,
+        "freshness_weight": 0.02,
+        "personal_weight": 0.02,
+        "category_weight": 0.02
+      },
+      "result_count": 7226,
+      "returned_count": 10,
+      "response_ms": 111.15,
+      "top_titles": [
+        "教务部",
+        "教务部简介",
+        "教务通知",
+        "本科生选课与期末考试安排通知（第14批）",
+        "本科生选课与期末考试安排通知（第24批）"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 0.9,
+      "mrr": 1.0,
+      "ndcg_at_10": 1.0,
+      "top5_hits": 5,
+      "top10_hits": 9
+    },
+    {
+      "mode": "expansion",
+      "query": "计算机",
+      "category": "department",
+      "manual_relevant_keywords": [
+        "计算机",
+        "软件工程",
+        "人工智能",
+        "信息"
+      ],
+      "expanded_terms": [
+        {
+          "term": "软件工程",
+          "weight": 0.55
+        },
+        {
+          "term": "信息检索",
+          "weight": 0.6
+        },
+        {
+          "term": "人工智能",
+          "weight": 0.65
+        },
+        {
+          "term": "智能科学",
+          "weight": 0.65
+        },
+        {
+          "term": "机器学习",
+          "weight": 0.7
+        }
+      ],
+      "route": {
+        "intent": "exact",
+        "bm25_weight": 0.58,
+        "title_weight": 0.2,
+        "anchor_weight": 0.08,
+        "content_weight": 0.05,
+        "link_weight": 0.03,
+        "freshness_weight": 0.02,
+        "personal_weight": 0.02,
+        "category_weight": 0.02
+      },
+      "result_count": 3030,
+      "returned_count": 10,
+      "response_ms": 259.11,
+      "top_titles": [
+        "计算机学院主页",
+        "计算机科学与技术系",
+        "计算机学院人工智能实验室开放日通知（第12批）",
+        "计算机学院人工智能实验室开放日通知（第2批）",
+        "计算机学院人工智能实验室开放日通知（第22批）"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 0.9,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.9938,
+      "top5_hits": 5,
+      "top10_hits": 9
+    },
+    {
+      "mode": "expansion",
+      "query": "推免",
+      "category": "admission",
+      "manual_relevant_keywords": [
+        "推免",
+        "保研",
+        "推荐免试",
+        "研究生招生"
+      ],
+      "expanded_terms": [
+        {
+          "term": "保研",
+          "weight": 0.8
+        },
+        {
+          "term": "推荐免试",
+          "weight": 0.75
+        },
+        {
+          "term": "研究生招生",
+          "weight": 0.6
+        },
+        {
+          "term": "研究生",
+          "weight": 0.45
+        }
+      ],
+      "route": {
+        "intent": "admission",
+        "bm25_weight": 0.5,
+        "title_weight": 0.18,
+        "anchor_weight": 0.08,
+        "content_weight": 0.1,
+        "link_weight": 0.03,
+        "freshness_weight": 0.04,
+        "personal_weight": 0.03,
+        "category_weight": 0.04
+      },
+      "result_count": 8081,
+      "returned_count": 10,
+      "response_ms": 155.59,
+      "top_titles": [
+        "推免研究生",
+        "2026年材料科学与工程学院推荐优秀应届本科毕业生免试攻读研究生工作细则公示",
+        "材料学院2022级推免特殊学术专长成果鉴定结果公示",
+        "物理科学学院举行师生线上交流日 聚焦考研推免-多彩校园-南开大学",
+        "南开大学研究生招生网"
+      ],
+      "precision_at_5": 0.8,
+      "precision_at_10": 0.7,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.7208,
+      "top5_hits": 4,
+      "top10_hits": 7
+    },
+    {
+      "mode": "expansion",
+      "query": "就业",
+      "category": "employment",
+      "manual_relevant_keywords": [
+        "就业",
+        "招聘",
+        "就业指导",
+        "校园招聘"
+      ],
+      "expanded_terms": [
+        {
+          "term": "招聘",
+          "weight": 0.7
+        },
+        {
+          "term": "就业指导",
+          "weight": 0.65
+        },
+        {
+          "term": "校园招聘",
+          "weight": 0.65
+        }
+      ],
+      "route": {
+        "intent": "exact",
+        "bm25_weight": 0.58,
+        "title_weight": 0.2,
+        "anchor_weight": 0.08,
+        "content_weight": 0.05,
+        "link_weight": 0.03,
+        "freshness_weight": 0.02,
+        "personal_weight": 0.02,
+        "category_weight": 0.02
+      },
+      "result_count": 5078,
+      "returned_count": 10,
+      "response_ms": 132.12,
+      "top_titles": [
+        "重点单位校园招聘会和就业指导活动（第17批）",
+        "重点单位校园招聘会和就业指导活动（第27批）",
+        "重点单位校园招聘会和就业指导活动（第7批）",
+        "就业政策|南开大学学生就业指导中心",
+        "企业主页|南开大学学生就业指导中心代发|南开大学学生就业指导中心"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 1.0,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "rerank",
+      "query": "实验室",
+      "category": "research",
+      "manual_relevant_keywords": [
+        "实验室",
+        "科研",
+        "平台",
+        "研究"
+      ],
+      "expanded_terms": [
+        {
+          "term": "科研平台",
+          "weight": 0.55
+        },
+        {
+          "term": "安全培训",
+          "weight": 0.55
+        },
+        {
+          "term": "开放日",
+          "weight": 0.45
+        }
+      ],
+      "route": {
+        "intent": "person_org",
+        "bm25_weight": 0.5,
+        "title_weight": 0.18,
+        "anchor_weight": 0.08,
+        "content_weight": 0.1,
+        "link_weight": 0.04,
+        "freshness_weight": 0.03,
+        "personal_weight": 0.03,
+        "category_weight": 0.04
+      },
+      "result_count": 8362,
+      "returned_count": 10,
+      "response_ms": 133.93,
+      "top_titles": [
+        "南开大学实验室设备处",
+        "重点实验室年报",
+        "南开大学数据库与信息系统实验室",
+        "南开大学实验室安全手册.pdf",
+        "国家重点实验室"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.8622,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "rerank",
+      "query": "奖学金",
+      "category": "academic",
+      "manual_relevant_keywords": [
+        "奖学金",
+        "资助",
+        "助学金",
+        "评定"
+      ],
+      "expanded_terms": [
+        {
+          "term": "助学金",
+          "weight": 0.6
+        },
+        {
+          "term": "资助",
+          "weight": 0.5
+        },
+        {
+          "term": "评定",
+          "weight": 0.55
+        },
+        {
+          "term": "评审",
+          "weight": 0.65
+        }
+      ],
+      "route": {
+        "intent": "exact",
+        "bm25_weight": 0.58,
+        "title_weight": 0.2,
+        "anchor_weight": 0.08,
+        "content_weight": 0.05,
+        "link_weight": 0.03,
+        "freshness_weight": 0.02,
+        "personal_weight": 0.02,
+        "category_weight": 0.02
+      },
+      "result_count": 3996,
+      "returned_count": 10,
+      "response_ms": 123.71,
+      "top_titles": [
+        "奖学金评审名单.xlsx",
+        "【通知】南开大学本科生海外学习奖学金寒假项目资助办法",
+        "第二十一届叶氏驼庵奖学金、第十三届蔡章阁奖助学金颁发-南开要闻-南开大学",
+        "研究生国家奖学金评审工作通知（第16批）",
+        "研究生国家奖学金评审工作通知（第6批）"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.7864,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "rerank",
+      "query": "人工智能",
+      "category": "research",
+      "manual_relevant_keywords": [
+        "人工智能",
+        "智能科学",
+        "机器学习",
+        "计算机"
+      ],
+      "expanded_terms": [
+        {
+          "term": "智能科学",
+          "weight": 0.65
+        },
+        {
+          "term": "机器学习",
+          "weight": 0.7
+        },
+        {
+          "term": "计算机",
+          "weight": 0.55
+        },
+        {
+          "term": "软件工程",
+          "weight": 0.55
+        },
+        {
+          "term": "信息检索",
+          "weight": 0.6
+        }
+      ],
+      "route": {
+        "intent": "exact",
+        "bm25_weight": 0.58,
+        "title_weight": 0.2,
+        "anchor_weight": 0.08,
+        "content_weight": 0.05,
+        "link_weight": 0.03,
+        "freshness_weight": 0.02,
+        "personal_weight": 0.02,
+        "category_weight": 0.02
+      },
+      "result_count": 3030,
+      "returned_count": 10,
+      "response_ms": 223.48,
+      "top_titles": [
+        "人工智能学院|南开大学本科招生网",
+        "南开大学本科教学人工智能工具使用规范（试行）",
+        "计算机学院人工智能实验室开放日通知（第32批）",
+        "计算机学院人工智能实验室开放日通知（第2批）",
+        "【关注天开园】人工智能赋能新型工业化研讨会举办-南开要闻-南开大学"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 1.0,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "rerank",
+      "query": "招生",
+      "category": "admission",
+      "manual_relevant_keywords": [
+        "招生",
+        "本科招生",
+        "研究生招生",
+        "录取"
+      ],
+      "expanded_terms": [
+        {
+          "term": "本科招生",
+          "weight": 0.75
+        },
+        {
+          "term": "研究生招生",
+          "weight": 0.75
+        },
+        {
+          "term": "录取",
+          "weight": 0.55
+        }
+      ],
+      "route": {
+        "intent": "admission",
+        "bm25_weight": 0.5,
+        "title_weight": 0.18,
+        "anchor_weight": 0.08,
+        "content_weight": 0.1,
+        "link_weight": 0.03,
+        "freshness_weight": 0.04,
+        "personal_weight": 0.03,
+        "category_weight": 0.04
+      },
+      "result_count": 8186,
+      "returned_count": 10,
+      "response_ms": 133.67,
+      "top_titles": [
+        "招生动态|南开大学本科招生网",
+        "招生政策|南开大学本科招生网",
+        "联系招生组|南开大学本科招生网",
+        "本科生招生",
+        "南开大学2025年本科招生公告（八）—南开大学2025年本科招生章程|南开大学本科招生网"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.9721,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "rerank",
+      "query": "研究生",
+      "category": "academic",
+      "manual_relevant_keywords": [
+        "研究生",
+        "硕士",
+        "博士",
+        "培养"
+      ],
+      "expanded_terms": [
+        {
+          "term": "硕士",
+          "weight": 0.55
+        },
+        {
+          "term": "博士",
+          "weight": 0.55
+        },
+        {
+          "term": "培养",
+          "weight": 0.45
+        },
+        {
+          "term": "学位",
+          "weight": 0.5
+        },
+        {
+          "term": "保研",
+          "weight": 0.55
+        },
+        {
+          "term": "推免",
+          "weight": 0.8
+        }
+      ],
+      "route": {
+        "intent": "admission",
+        "bm25_weight": 0.5,
+        "title_weight": 0.18,
+        "anchor_weight": 0.08,
+        "content_weight": 0.1,
+        "link_weight": 0.03,
+        "freshness_weight": 0.04,
+        "personal_weight": 0.03,
+        "category_weight": 0.04
+      },
+      "result_count": 8440,
+      "returned_count": 10,
+      "response_ms": 139.77,
+      "top_titles": [
+        "博士研究生",
+        "研究生培养",
+        "研究生招生",
+        "研究生教育",
+        "研究生教学"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.9904,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "rerank",
+      "query": "图书馆",
+      "category": "library",
+      "manual_relevant_keywords": [
+        "图书馆",
+        "数据库",
+        "电子资源",
+        "借阅"
+      ],
+      "expanded_terms": [
+        {
+          "term": "电子资源",
+          "weight": 0.65
+        },
+        {
+          "term": "数据库",
+          "weight": 0.65
+        },
+        {
+          "term": "借阅",
+          "weight": 0.55
+        },
+        {
+          "term": "培训",
+          "weight": 0.45
+        }
+      ],
+      "route": {
+        "intent": "exact",
+        "bm25_weight": 0.58,
+        "title_weight": 0.2,
+        "anchor_weight": 0.08,
+        "content_weight": 0.05,
+        "link_weight": 0.03,
+        "freshness_weight": 0.02,
+        "personal_weight": 0.02,
+        "category_weight": 0.02
+      },
+      "result_count": 2746,
+      "returned_count": 10,
+      "response_ms": 97.25,
+      "top_titles": [
+        "图书馆数据库培训和电子资源使用说明（第29批）",
+        "图书馆数据库培训和电子资源使用说明（第19批）",
+        "图书馆数据库培训和电子资源使用说明（第9批）",
+        "图书馆概况",
+        "南开大学图书馆"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 1.0,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "rerank",
+      "query": "教务",
+      "category": "academic",
+      "manual_relevant_keywords": [
+        "教务",
+        "选课",
+        "考试",
+        "本科"
+      ],
+      "expanded_terms": [
+        {
+          "term": "选课",
+          "weight": 0.65
+        },
+        {
+          "term": "考试",
+          "weight": 0.6
+        },
+        {
+          "term": "本科",
+          "weight": 0.5
+        },
+        {
+          "term": "培养方案",
+          "weight": 0.55
+        }
+      ],
+      "route": {
+        "intent": "exact",
+        "bm25_weight": 0.58,
+        "title_weight": 0.2,
+        "anchor_weight": 0.08,
+        "content_weight": 0.05,
+        "link_weight": 0.03,
+        "freshness_weight": 0.02,
+        "personal_weight": 0.02,
+        "category_weight": 0.02
+      },
+      "result_count": 7226,
+      "returned_count": 10,
+      "response_ms": 104.19,
+      "top_titles": [
+        "教务部",
+        "教务部简介",
+        "教务通知",
+        "本科生选课与期末考试安排通知（第14批）",
+        "本科生选课与期末考试安排通知（第4批）"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.9615,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "rerank",
+      "query": "计算机",
+      "category": "department",
+      "manual_relevant_keywords": [
+        "计算机",
+        "软件工程",
+        "人工智能",
+        "信息"
+      ],
+      "expanded_terms": [
+        {
+          "term": "软件工程",
+          "weight": 0.55
+        },
+        {
+          "term": "信息检索",
+          "weight": 0.6
+        },
+        {
+          "term": "人工智能",
+          "weight": 0.65
+        },
+        {
+          "term": "智能科学",
+          "weight": 0.65
+        },
+        {
+          "term": "机器学习",
+          "weight": 0.7
+        }
+      ],
+      "route": {
+        "intent": "exact",
+        "bm25_weight": 0.58,
+        "title_weight": 0.2,
+        "anchor_weight": 0.08,
+        "content_weight": 0.05,
+        "link_weight": 0.03,
+        "freshness_weight": 0.02,
+        "personal_weight": 0.02,
+        "category_weight": 0.02
+      },
+      "result_count": 3030,
+      "returned_count": 10,
+      "response_ms": 257.96,
+      "top_titles": [
+        "计算机学院主页",
+        "计算机科学与技术系",
+        "计算机学院人工智能实验室开放日通知（第32批）",
+        "计算机学院人工智能实验室开放日通知（第2批）",
+        "计算机学院人工智能实验室开放日通知（第22批）"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 0.9,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.9938,
+      "top5_hits": 5,
+      "top10_hits": 9
+    },
+    {
+      "mode": "rerank",
+      "query": "推免",
+      "category": "admission",
+      "manual_relevant_keywords": [
+        "推免",
+        "保研",
+        "推荐免试",
+        "研究生招生"
+      ],
+      "expanded_terms": [
+        {
+          "term": "保研",
+          "weight": 0.8
+        },
+        {
+          "term": "推荐免试",
+          "weight": 0.75
+        },
+        {
+          "term": "研究生招生",
+          "weight": 0.6
+        },
+        {
+          "term": "研究生",
+          "weight": 0.45
+        }
+      ],
+      "route": {
+        "intent": "admission",
+        "bm25_weight": 0.5,
+        "title_weight": 0.18,
+        "anchor_weight": 0.08,
+        "content_weight": 0.1,
+        "link_weight": 0.03,
+        "freshness_weight": 0.04,
+        "personal_weight": 0.03,
+        "category_weight": 0.04
+      },
+      "result_count": 8081,
+      "returned_count": 10,
+      "response_ms": 183.78,
+      "top_titles": [
+        "推免研究生",
+        "2026年材料科学与工程学院推荐优秀应届本科毕业生免试攻读研究生工作细则公示",
+        "材料学院2022级推免特殊学术专长成果鉴定结果公示",
+        "南开大学研究生招生网",
+        "物理科学学院举行师生线上交流日 聚焦考研推免-多彩校园-南开大学"
+      ],
+      "precision_at_5": 0.8,
+      "precision_at_10": 0.8,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.7533,
+      "top5_hits": 4,
+      "top10_hits": 8
+    },
+    {
+      "mode": "rerank",
+      "query": "就业",
+      "category": "employment",
+      "manual_relevant_keywords": [
+        "就业",
+        "招聘",
+        "就业指导",
+        "校园招聘"
+      ],
+      "expanded_terms": [
+        {
+          "term": "招聘",
+          "weight": 0.7
+        },
+        {
+          "term": "就业指导",
+          "weight": 0.65
+        },
+        {
+          "term": "校园招聘",
+          "weight": 0.65
+        }
+      ],
+      "route": {
+        "intent": "exact",
+        "bm25_weight": 0.58,
+        "title_weight": 0.2,
+        "anchor_weight": 0.08,
+        "content_weight": 0.05,
+        "link_weight": 0.03,
+        "freshness_weight": 0.02,
+        "personal_weight": 0.02,
+        "category_weight": 0.02
+      },
+      "result_count": 5078,
+      "returned_count": 10,
+      "response_ms": 110.25,
+      "top_titles": [
+        "重点单位校园招聘会和就业指导活动（第7批）",
+        "重点单位校园招聘会和就业指导活动（第17批）",
+        "就业政策|南开大学学生就业指导中心",
+        "重点单位校园招聘会和就业指导活动（第27批）",
+        "招聘信息|南开大学学生就业指导中心"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 1.0,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "rerank_plus_category",
+      "query": "实验室",
+      "category": "research",
+      "manual_relevant_keywords": [
+        "实验室",
+        "科研",
+        "平台",
+        "研究"
+      ],
+      "expanded_terms": [
+        {
+          "term": "科研平台",
+          "weight": 0.55
+        },
+        {
+          "term": "安全培训",
+          "weight": 0.55
+        },
+        {
+          "term": "开放日",
+          "weight": 0.45
+        }
+      ],
+      "route": {
+        "intent": "person_org",
+        "bm25_weight": 0.5,
+        "title_weight": 0.18,
+        "anchor_weight": 0.08,
+        "content_weight": 0.1,
+        "link_weight": 0.04,
+        "freshness_weight": 0.03,
+        "personal_weight": 0.03,
+        "category_weight": 0.04
+      },
+      "result_count": 8362,
+      "returned_count": 10,
+      "response_ms": 125.31,
+      "top_titles": [
+        "重点实验室年报",
+        "南开大学实验室设备处",
+        "南开大学数据库与信息系统实验室",
+        "国家重点实验室",
+        "教育部重点实验室"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.947,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "rerank_plus_category",
+      "query": "奖学金",
+      "category": "academic",
+      "manual_relevant_keywords": [
+        "奖学金",
+        "资助",
+        "助学金",
+        "评定"
+      ],
+      "expanded_terms": [
+        {
+          "term": "助学金",
+          "weight": 0.6
+        },
+        {
+          "term": "资助",
+          "weight": 0.5
+        },
+        {
+          "term": "评定",
+          "weight": 0.55
+        },
+        {
+          "term": "评审",
+          "weight": 0.65
+        }
+      ],
+      "route": {
+        "intent": "exact",
+        "bm25_weight": 0.58,
+        "title_weight": 0.2,
+        "anchor_weight": 0.08,
+        "content_weight": 0.05,
+        "link_weight": 0.03,
+        "freshness_weight": 0.02,
+        "personal_weight": 0.02,
+        "category_weight": 0.02
+      },
+      "result_count": 3996,
+      "returned_count": 10,
+      "response_ms": 106.83,
+      "top_titles": [
+        "奖学金评审名单.xlsx",
+        "【通知】南开大学本科生海外学习奖学金寒假项目资助办法",
+        "第二十一届叶氏驼庵奖学金、第十三届蔡章阁奖助学金颁发-南开要闻-南开大学",
+        "研究生国家奖学金评审工作通知（第16批）",
+        "研究生国家奖学金评审工作通知（第6批）"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.7864,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "rerank_plus_category",
+      "query": "人工智能",
+      "category": "research",
+      "manual_relevant_keywords": [
+        "人工智能",
+        "智能科学",
+        "机器学习",
+        "计算机"
+      ],
+      "expanded_terms": [
+        {
+          "term": "智能科学",
+          "weight": 0.65
+        },
+        {
+          "term": "机器学习",
+          "weight": 0.7
+        },
+        {
+          "term": "计算机",
+          "weight": 0.55
+        },
+        {
+          "term": "软件工程",
+          "weight": 0.55
+        },
+        {
+          "term": "信息检索",
+          "weight": 0.6
+        }
+      ],
+      "route": {
+        "intent": "exact",
+        "bm25_weight": 0.58,
+        "title_weight": 0.2,
+        "anchor_weight": 0.08,
+        "content_weight": 0.05,
+        "link_weight": 0.03,
+        "freshness_weight": 0.02,
+        "personal_weight": 0.02,
+        "category_weight": 0.02
+      },
+      "result_count": 3030,
+      "returned_count": 10,
+      "response_ms": 219.75,
+      "top_titles": [
+        "人工智能学院|南开大学本科招生网",
+        "南开大学本科教学人工智能工具使用规范（试行）",
+        "计算机学院人工智能实验室开放日通知（第32批）",
+        "计算机学院人工智能实验室开放日通知（第2批）",
+        "【关注天开园】人工智能赋能新型工业化研讨会举办-南开要闻-南开大学"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 1.0,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "rerank_plus_category",
+      "query": "招生",
+      "category": "admission",
+      "manual_relevant_keywords": [
+        "招生",
+        "本科招生",
+        "研究生招生",
+        "录取"
+      ],
+      "expanded_terms": [
+        {
+          "term": "本科招生",
+          "weight": 0.75
+        },
+        {
+          "term": "研究生招生",
+          "weight": 0.75
+        },
+        {
+          "term": "录取",
+          "weight": 0.55
+        }
+      ],
+      "route": {
+        "intent": "admission",
+        "bm25_weight": 0.5,
+        "title_weight": 0.18,
+        "anchor_weight": 0.08,
+        "content_weight": 0.1,
+        "link_weight": 0.03,
+        "freshness_weight": 0.04,
+        "personal_weight": 0.03,
+        "category_weight": 0.04
+      },
+      "result_count": 8186,
+      "returned_count": 10,
+      "response_ms": 119.39,
+      "top_titles": [
+        "招生动态|南开大学本科招生网",
+        "招生政策|南开大学本科招生网",
+        "联系招生组|南开大学本科招生网",
+        "南开大学2025年本科招生公告（八）—南开大学2025年本科招生章程|南开大学本科招生网",
+        "南开大学研究生招生网"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 1.0,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "rerank_plus_category",
+      "query": "研究生",
+      "category": "academic",
+      "manual_relevant_keywords": [
+        "研究生",
+        "硕士",
+        "博士",
+        "培养"
+      ],
+      "expanded_terms": [
+        {
+          "term": "硕士",
+          "weight": 0.55
+        },
+        {
+          "term": "博士",
+          "weight": 0.55
+        },
+        {
+          "term": "培养",
+          "weight": 0.45
+        },
+        {
+          "term": "学位",
+          "weight": 0.5
+        },
+        {
+          "term": "保研",
+          "weight": 0.55
+        },
+        {
+          "term": "推免",
+          "weight": 0.8
+        }
+      ],
+      "route": {
+        "intent": "admission",
+        "bm25_weight": 0.5,
+        "title_weight": 0.18,
+        "anchor_weight": 0.08,
+        "content_weight": 0.1,
+        "link_weight": 0.03,
+        "freshness_weight": 0.04,
+        "personal_weight": 0.03,
+        "category_weight": 0.04
+      },
+      "result_count": 8440,
+      "returned_count": 10,
+      "response_ms": 144.35,
+      "top_titles": [
+        "博士研究生",
+        "研究生培养",
+        "研究生招生",
+        "研究生教学",
+        "南开大学研究生招生网"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.9697,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "rerank_plus_category",
+      "query": "图书馆",
+      "category": "library",
+      "manual_relevant_keywords": [
+        "图书馆",
+        "数据库",
+        "电子资源",
+        "借阅"
+      ],
+      "expanded_terms": [
+        {
+          "term": "电子资源",
+          "weight": 0.65
+        },
+        {
+          "term": "数据库",
+          "weight": 0.65
+        },
+        {
+          "term": "借阅",
+          "weight": 0.55
+        },
+        {
+          "term": "培训",
+          "weight": 0.45
+        }
+      ],
+      "route": {
+        "intent": "exact",
+        "bm25_weight": 0.58,
+        "title_weight": 0.2,
+        "anchor_weight": 0.08,
+        "content_weight": 0.05,
+        "link_weight": 0.03,
+        "freshness_weight": 0.02,
+        "personal_weight": 0.02,
+        "category_weight": 0.02
+      },
+      "result_count": 2746,
+      "returned_count": 10,
+      "response_ms": 102.63,
+      "top_titles": [
+        "图书馆数据库培训和电子资源使用说明（第29批）",
+        "图书馆数据库培训和电子资源使用说明（第19批）",
+        "图书馆数据库培训和电子资源使用说明（第9批）",
+        "图书馆概况",
+        "南开大学图书馆"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.997,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "rerank_plus_category",
+      "query": "教务",
+      "category": "academic",
+      "manual_relevant_keywords": [
+        "教务",
+        "选课",
+        "考试",
+        "本科"
+      ],
+      "expanded_terms": [
+        {
+          "term": "选课",
+          "weight": 0.65
+        },
+        {
+          "term": "考试",
+          "weight": 0.6
+        },
+        {
+          "term": "本科",
+          "weight": 0.5
+        },
+        {
+          "term": "培养方案",
+          "weight": 0.55
+        }
+      ],
+      "route": {
+        "intent": "exact",
+        "bm25_weight": 0.58,
+        "title_weight": 0.2,
+        "anchor_weight": 0.08,
+        "content_weight": 0.05,
+        "link_weight": 0.03,
+        "freshness_weight": 0.02,
+        "personal_weight": 0.02,
+        "category_weight": 0.02
+      },
+      "result_count": 7226,
+      "returned_count": 10,
+      "response_ms": 93.98,
+      "top_titles": [
+        "教务部",
+        "教务部简介",
+        "教务通知",
+        "本科生选课与期末考试安排通知（第14批）",
+        "本科生选课与期末考试安排通知（第4批）"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.9615,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "rerank_plus_category",
+      "query": "计算机",
+      "category": "department",
+      "manual_relevant_keywords": [
+        "计算机",
+        "软件工程",
+        "人工智能",
+        "信息"
+      ],
+      "expanded_terms": [
+        {
+          "term": "软件工程",
+          "weight": 0.55
+        },
+        {
+          "term": "信息检索",
+          "weight": 0.6
+        },
+        {
+          "term": "人工智能",
+          "weight": 0.65
+        },
+        {
+          "term": "智能科学",
+          "weight": 0.65
+        },
+        {
+          "term": "机器学习",
+          "weight": 0.7
+        }
+      ],
+      "route": {
+        "intent": "exact",
+        "bm25_weight": 0.58,
+        "title_weight": 0.2,
+        "anchor_weight": 0.08,
+        "content_weight": 0.05,
+        "link_weight": 0.03,
+        "freshness_weight": 0.02,
+        "personal_weight": 0.02,
+        "category_weight": 0.02
+      },
+      "result_count": 3030,
+      "returned_count": 10,
+      "response_ms": 261.9,
+      "top_titles": [
+        "计算机学院主页",
+        "计算机科学与技术系",
+        "计算机学院人工智能实验室开放日通知（第32批）",
+        "计算机学院人工智能实验室开放日通知（第2批）",
+        "计算机学院人工智能实验室开放日通知（第22批）"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 0.9,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.9938,
+      "top5_hits": 5,
+      "top10_hits": 9
+    },
+    {
+      "mode": "rerank_plus_category",
+      "query": "推免",
+      "category": "admission",
+      "manual_relevant_keywords": [
+        "推免",
+        "保研",
+        "推荐免试",
+        "研究生招生"
+      ],
+      "expanded_terms": [
+        {
+          "term": "保研",
+          "weight": 0.8
+        },
+        {
+          "term": "推荐免试",
+          "weight": 0.75
+        },
+        {
+          "term": "研究生招生",
+          "weight": 0.6
+        },
+        {
+          "term": "研究生",
+          "weight": 0.45
+        }
+      ],
+      "route": {
+        "intent": "admission",
+        "bm25_weight": 0.5,
+        "title_weight": 0.18,
+        "anchor_weight": 0.08,
+        "content_weight": 0.1,
+        "link_weight": 0.03,
+        "freshness_weight": 0.04,
+        "personal_weight": 0.03,
+        "category_weight": 0.04
+      },
+      "result_count": 8081,
+      "returned_count": 10,
+      "response_ms": 136.9,
+      "top_titles": [
+        "推免研究生",
+        "南开大学研究生招生网",
+        "2026年材料科学与工程学院推荐优秀应届本科毕业生免试攻读研究生工作细则公示",
+        "材料学院2022级推免特殊学术专长成果鉴定结果公示",
+        "考生主页"
+      ],
+      "precision_at_5": 0.8,
+      "precision_at_10": 0.9,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.8483,
+      "top5_hits": 4,
+      "top10_hits": 9
+    },
+    {
+      "mode": "rerank_plus_category",
+      "query": "就业",
+      "category": "employment",
+      "manual_relevant_keywords": [
+        "就业",
+        "招聘",
+        "就业指导",
+        "校园招聘"
+      ],
+      "expanded_terms": [
+        {
+          "term": "招聘",
+          "weight": 0.7
+        },
+        {
+          "term": "就业指导",
+          "weight": 0.65
+        },
+        {
+          "term": "校园招聘",
+          "weight": 0.65
+        }
+      ],
+      "route": {
+        "intent": "exact",
+        "bm25_weight": 0.58,
+        "title_weight": 0.2,
+        "anchor_weight": 0.08,
+        "content_weight": 0.05,
+        "link_weight": 0.03,
+        "freshness_weight": 0.02,
+        "personal_weight": 0.02,
+        "category_weight": 0.02
+      },
+      "result_count": 5078,
+      "returned_count": 10,
+      "response_ms": 126.05,
+      "top_titles": [
+        "重点单位校园招聘会和就业指导活动（第7批）",
+        "重点单位校园招聘会和就业指导活动（第17批）",
+        "就业政策|南开大学学生就业指导中心",
+        "重点单位校园招聘会和就业指导活动（第27批）",
+        "招聘信息|南开大学学生就业指导中心"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 1.0,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "rerank_plus_personal",
+      "query": "实验室",
+      "category": "research",
+      "manual_relevant_keywords": [
+        "实验室",
+        "科研",
+        "平台",
+        "研究"
+      ],
+      "expanded_terms": [
+        {
+          "term": "科研平台",
+          "weight": 0.55
+        },
+        {
+          "term": "安全培训",
+          "weight": 0.55
+        },
+        {
+          "term": "开放日",
+          "weight": 0.45
+        }
+      ],
+      "route": {
+        "intent": "person_org",
+        "bm25_weight": 0.5,
+        "title_weight": 0.18,
+        "anchor_weight": 0.08,
+        "content_weight": 0.1,
+        "link_weight": 0.04,
+        "freshness_weight": 0.03,
+        "personal_weight": 0.03,
+        "category_weight": 0.04
+      },
+      "result_count": 8362,
+      "returned_count": 10,
+      "response_ms": 356.46,
+      "top_titles": [
+        "重点实验室年报",
+        "南开大学实验室设备处",
+        "南开大学数据库与信息系统实验室",
+        "国家重点实验室",
+        "天津市网络与数据安全技术重点实验室"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.9362,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "rerank_plus_personal",
+      "query": "奖学金",
+      "category": "academic",
+      "manual_relevant_keywords": [
+        "奖学金",
+        "资助",
+        "助学金",
+        "评定"
+      ],
+      "expanded_terms": [
+        {
+          "term": "助学金",
+          "weight": 0.6
+        },
+        {
+          "term": "资助",
+          "weight": 0.5
+        },
+        {
+          "term": "评定",
+          "weight": 0.55
+        },
+        {
+          "term": "评审",
+          "weight": 0.65
+        }
+      ],
+      "route": {
+        "intent": "exact",
+        "bm25_weight": 0.58,
+        "title_weight": 0.2,
+        "anchor_weight": 0.08,
+        "content_weight": 0.05,
+        "link_weight": 0.03,
+        "freshness_weight": 0.02,
+        "personal_weight": 0.02,
+        "category_weight": 0.02
+      },
+      "result_count": 3996,
+      "returned_count": 10,
+      "response_ms": 357.54,
+      "top_titles": [
+        "奖学金评审名单.xlsx",
+        "【通知】南开大学本科生海外学习奖学金寒假项目资助办法",
+        "第二十一届叶氏驼庵奖学金、第十三届蔡章阁奖助学金颁发-南开要闻-南开大学",
+        "研究生国家奖学金评审工作通知（第16批）",
+        "研究生国家奖学金评审工作通知（第6批）"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.7864,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "rerank_plus_personal",
+      "query": "人工智能",
+      "category": "research",
+      "manual_relevant_keywords": [
+        "人工智能",
+        "智能科学",
+        "机器学习",
+        "计算机"
+      ],
+      "expanded_terms": [
+        {
+          "term": "智能科学",
+          "weight": 0.65
+        },
+        {
+          "term": "机器学习",
+          "weight": 0.7
+        },
+        {
+          "term": "计算机",
+          "weight": 0.55
+        },
+        {
+          "term": "软件工程",
+          "weight": 0.55
+        },
+        {
+          "term": "信息检索",
+          "weight": 0.6
+        }
+      ],
+      "route": {
+        "intent": "exact",
+        "bm25_weight": 0.58,
+        "title_weight": 0.2,
+        "anchor_weight": 0.08,
+        "content_weight": 0.05,
+        "link_weight": 0.03,
+        "freshness_weight": 0.02,
+        "personal_weight": 0.02,
+        "category_weight": 0.02
+      },
+      "result_count": 3030,
+      "returned_count": 10,
+      "response_ms": 1398.26,
+      "top_titles": [
+        "人工智能学院|南开大学本科招生网",
+        "计算机学院人工智能实验室开放日通知（第32批）",
+        "计算机学院人工智能实验室开放日通知（第2批）",
+        "南开大学本科教学人工智能工具使用规范（试行）",
+        "【关注天开园】人工智能赋能新型工业化研讨会举办-南开要闻-南开大学"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 1.0,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "rerank_plus_personal",
+      "query": "招生",
+      "category": "admission",
+      "manual_relevant_keywords": [
+        "招生",
+        "本科招生",
+        "研究生招生",
+        "录取"
+      ],
+      "expanded_terms": [
+        {
+          "term": "本科招生",
+          "weight": 0.75
+        },
+        {
+          "term": "研究生招生",
+          "weight": 0.75
+        },
+        {
+          "term": "录取",
+          "weight": 0.55
+        }
+      ],
+      "route": {
+        "intent": "admission",
+        "bm25_weight": 0.5,
+        "title_weight": 0.18,
+        "anchor_weight": 0.08,
+        "content_weight": 0.1,
+        "link_weight": 0.03,
+        "freshness_weight": 0.04,
+        "personal_weight": 0.03,
+        "category_weight": 0.04
+      },
+      "result_count": 8186,
+      "returned_count": 10,
+      "response_ms": 282.55,
+      "top_titles": [
+        "招生动态|南开大学本科招生网",
+        "招生政策|南开大学本科招生网",
+        "联系招生组|南开大学本科招生网",
+        "南开大学2025年本科招生公告（八）—南开大学2025年本科招生章程|南开大学本科招生网",
+        "南开大学研究生招生网"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.996,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "rerank_plus_personal",
+      "query": "研究生",
+      "category": "academic",
+      "manual_relevant_keywords": [
+        "研究生",
+        "硕士",
+        "博士",
+        "培养"
+      ],
+      "expanded_terms": [
+        {
+          "term": "硕士",
+          "weight": 0.55
+        },
+        {
+          "term": "博士",
+          "weight": 0.55
+        },
+        {
+          "term": "培养",
+          "weight": 0.45
+        },
+        {
+          "term": "学位",
+          "weight": 0.5
+        },
+        {
+          "term": "保研",
+          "weight": 0.55
+        },
+        {
+          "term": "推免",
+          "weight": 0.8
+        }
+      ],
+      "route": {
+        "intent": "admission",
+        "bm25_weight": 0.5,
+        "title_weight": 0.18,
+        "anchor_weight": 0.08,
+        "content_weight": 0.1,
+        "link_weight": 0.03,
+        "freshness_weight": 0.04,
+        "personal_weight": 0.03,
+        "category_weight": 0.04
+      },
+      "result_count": 8440,
+      "returned_count": 10,
+      "response_ms": 387.07,
+      "top_titles": [
+        "博士研究生",
+        "研究生招生",
+        "研究生培养",
+        "研究生教学",
+        "南开大学研究生招生网"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.9697,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "rerank_plus_personal",
+      "query": "图书馆",
+      "category": "library",
+      "manual_relevant_keywords": [
+        "图书馆",
+        "数据库",
+        "电子资源",
+        "借阅"
+      ],
+      "expanded_terms": [
+        {
+          "term": "电子资源",
+          "weight": 0.65
+        },
+        {
+          "term": "数据库",
+          "weight": 0.65
+        },
+        {
+          "term": "借阅",
+          "weight": 0.55
+        },
+        {
+          "term": "培训",
+          "weight": 0.45
+        }
+      ],
+      "route": {
+        "intent": "exact",
+        "bm25_weight": 0.58,
+        "title_weight": 0.2,
+        "anchor_weight": 0.08,
+        "content_weight": 0.05,
+        "link_weight": 0.03,
+        "freshness_weight": 0.02,
+        "personal_weight": 0.02,
+        "category_weight": 0.02
+      },
+      "result_count": 2746,
+      "returned_count": 10,
+      "response_ms": 340.79,
+      "top_titles": [
+        "图书馆数据库培训和电子资源使用说明（第29批）",
+        "图书馆数据库培训和电子资源使用说明（第19批）",
+        "图书馆数据库培训和电子资源使用说明（第9批）",
+        "图书馆概况",
+        "南开大学图书馆"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.9931,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "rerank_plus_personal",
+      "query": "教务",
+      "category": "academic",
+      "manual_relevant_keywords": [
+        "教务",
+        "选课",
+        "考试",
+        "本科"
+      ],
+      "expanded_terms": [
+        {
+          "term": "选课",
+          "weight": 0.65
+        },
+        {
+          "term": "考试",
+          "weight": 0.6
+        },
+        {
+          "term": "本科",
+          "weight": 0.5
+        },
+        {
+          "term": "培养方案",
+          "weight": 0.55
+        }
+      ],
+      "route": {
+        "intent": "exact",
+        "bm25_weight": 0.58,
+        "title_weight": 0.2,
+        "anchor_weight": 0.08,
+        "content_weight": 0.05,
+        "link_weight": 0.03,
+        "freshness_weight": 0.02,
+        "personal_weight": 0.02,
+        "category_weight": 0.02
+      },
+      "result_count": 7226,
+      "returned_count": 10,
+      "response_ms": 319.05,
+      "top_titles": [
+        "教务部",
+        "教务部简介",
+        "教务通知",
+        "本科生选课与期末考试安排通知（第14批）",
+        "本科生选课与期末考试安排通知（第4批）"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.9615,
+      "top5_hits": 5,
+      "top10_hits": 10
+    },
+    {
+      "mode": "rerank_plus_personal",
+      "query": "计算机",
+      "category": "department",
+      "manual_relevant_keywords": [
+        "计算机",
+        "软件工程",
+        "人工智能",
+        "信息"
+      ],
+      "expanded_terms": [
+        {
+          "term": "软件工程",
+          "weight": 0.55
+        },
+        {
+          "term": "信息检索",
+          "weight": 0.6
+        },
+        {
+          "term": "人工智能",
+          "weight": 0.65
+        },
+        {
+          "term": "智能科学",
+          "weight": 0.65
+        },
+        {
+          "term": "机器学习",
+          "weight": 0.7
+        }
+      ],
+      "route": {
+        "intent": "exact",
+        "bm25_weight": 0.58,
+        "title_weight": 0.2,
+        "anchor_weight": 0.08,
+        "content_weight": 0.05,
+        "link_weight": 0.03,
+        "freshness_weight": 0.02,
+        "personal_weight": 0.02,
+        "category_weight": 0.02
+      },
+      "result_count": 3030,
+      "returned_count": 10,
+      "response_ms": 1674.6,
+      "top_titles": [
+        "计算机学院主页",
+        "计算机科学与技术系",
+        "计算机学院人工智能实验室开放日通知（第32批）",
+        "计算机学院人工智能实验室开放日通知（第2批）",
+        "计算机学院人工智能实验室开放日通知（第22批）"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 0.9,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.9938,
+      "top5_hits": 5,
+      "top10_hits": 9
+    },
+    {
+      "mode": "rerank_plus_personal",
+      "query": "推免",
+      "category": "admission",
+      "manual_relevant_keywords": [
+        "推免",
+        "保研",
+        "推荐免试",
+        "研究生招生"
+      ],
+      "expanded_terms": [
+        {
+          "term": "保研",
+          "weight": 0.8
+        },
+        {
+          "term": "推荐免试",
+          "weight": 0.75
+        },
+        {
+          "term": "研究生招生",
+          "weight": 0.6
+        },
+        {
+          "term": "研究生",
+          "weight": 0.45
+        }
+      ],
+      "route": {
+        "intent": "admission",
+        "bm25_weight": 0.5,
+        "title_weight": 0.18,
+        "anchor_weight": 0.08,
+        "content_weight": 0.1,
+        "link_weight": 0.03,
+        "freshness_weight": 0.04,
+        "personal_weight": 0.03,
+        "category_weight": 0.04
+      },
+      "result_count": 8081,
+      "returned_count": 10,
+      "response_ms": 395.15,
+      "top_titles": [
+        "推免研究生",
+        "2026年材料科学与工程学院推荐优秀应届本科毕业生免试攻读研究生工作细则公示",
+        "南开大学研究生招生网",
+        "材料学院2022级推免特殊学术专长成果鉴定结果公示",
+        "考生主页"
+      ],
+      "precision_at_5": 0.8,
+      "precision_at_10": 0.9,
+      "mrr": 1.0,
+      "ndcg_at_10": 0.7855,
+      "top5_hits": 4,
+      "top10_hits": 9
+    },
+    {
+      "mode": "rerank_plus_personal",
+      "query": "就业",
+      "category": "employment",
+      "manual_relevant_keywords": [
+        "就业",
+        "招聘",
+        "就业指导",
+        "校园招聘"
+      ],
+      "expanded_terms": [
+        {
+          "term": "招聘",
+          "weight": 0.7
+        },
+        {
+          "term": "就业指导",
+          "weight": 0.65
+        },
+        {
+          "term": "校园招聘",
+          "weight": 0.65
+        }
+      ],
+      "route": {
+        "intent": "exact",
+        "bm25_weight": 0.58,
+        "title_weight": 0.2,
+        "anchor_weight": 0.08,
+        "content_weight": 0.05,
+        "link_weight": 0.03,
+        "freshness_weight": 0.02,
+        "personal_weight": 0.02,
+        "category_weight": 0.02
+      },
+      "result_count": 5078,
+      "returned_count": 10,
+      "response_ms": 453.99,
+      "top_titles": [
+        "重点单位校园招聘会和就业指导活动（第7批）",
+        "重点单位校园招聘会和就业指导活动（第17批）",
+        "就业政策|南开大学学生就业指导中心",
+        "重点单位校园招聘会和就业指导活动（第27批）",
+        "招聘信息|南开大学学生就业指导中心"
+      ],
+      "precision_at_5": 1.0,
+      "precision_at_10": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_10": 1.0,
+      "top5_hits": 5,
+      "top10_hits": 10
+    }
+  ]
+}

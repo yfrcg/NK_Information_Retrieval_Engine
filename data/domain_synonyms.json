@@ -1,0 +1,62 @@
+{
+  "no_expand": ["南开", "通知", "公告"],
+  "保研": [
+    {"term": "推免", "weight": 0.8},
+    {"term": "推荐免试", "weight": 0.75},
+    {"term": "研究生", "weight": 0.45}
+  ],
+  "推免": [
+    {"term": "保研", "weight": 0.8},
+    {"term": "推荐免试", "weight": 0.75},
+    {"term": "研究生招生", "weight": 0.6}
+  ],
+  "奖学金": [
+    {"term": "助学金", "weight": 0.6},
+    {"term": "资助", "weight": 0.5},
+    {"term": "评定", "weight": 0.55},
+    {"term": "评审", "weight": 0.65}
+  ],
+  "人工智能": [
+    {"term": "智能科学", "weight": 0.65},
+    {"term": "机器学习", "weight": 0.7},
+    {"term": "计算机", "weight": 0.55}
+  ],
+  "招生": [
+    {"term": "本科招生", "weight": 0.75},
+    {"term": "研究生招生", "weight": 0.75},
+    {"term": "录取", "weight": 0.55}
+  ],
+  "研究生": [
+    {"term": "硕士", "weight": 0.55},
+    {"term": "博士", "weight": 0.55},
+    {"term": "培养", "weight": 0.45},
+    {"term": "学位", "weight": 0.5}
+  ],
+  "图书馆": [
+    {"term": "电子资源", "weight": 0.65},
+    {"term": "数据库", "weight": 0.65},
+    {"term": "借阅", "weight": 0.55},
+    {"term": "培训", "weight": 0.45}
+  ],
+  "教务": [
+    {"term": "选课", "weight": 0.65},
+    {"term": "考试", "weight": 0.6},
+    {"term": "本科", "weight": 0.5},
+    {"term": "培养方案", "weight": 0.55}
+  ],
+  "计算机": [
+    {"term": "软件工程", "weight": 0.55},
+    {"term": "信息检索", "weight": 0.6},
+    {"term": "人工智能", "weight": 0.65}
+  ],
+  "就业": [
+    {"term": "招聘", "weight": 0.7},
+    {"term": "就业指导", "weight": 0.65},
+    {"term": "校园招聘", "weight": 0.65}
+  ],
+  "实验室": [
+    {"term": "科研平台", "weight": 0.55},
+    {"term": "安全培训", "weight": 0.55},
+    {"term": "开放日", "weight": 0.45}
+  ]
+}

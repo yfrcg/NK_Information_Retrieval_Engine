@@ -1,0 +1,52 @@
+[
+  {
+    "query": "实验室",
+    "manual_relevant_keywords": ["实验室", "科研", "平台", "研究"],
+    "category": "research"
+  },
+  {
+    "query": "奖学金",
+    "manual_relevant_keywords": ["奖学金", "资助", "助学金", "评定"],
+    "category": "academic"
+  },
+  {
+    "query": "人工智能",
+    "manual_relevant_keywords": ["人工智能", "智能科学", "机器学习", "计算机"],
+    "category": "research"
+  },
+  {
+    "query": "招生",
+    "manual_relevant_keywords": ["招生", "本科招生", "研究生招生", "录取"],
+    "category": "admission"
+  },
+  {
+    "query": "研究生",
+    "manual_relevant_keywords": ["研究生", "硕士", "博士", "培养"],
+    "category": "academic"
+  },
+  {
+    "query": "图书馆",
+    "manual_relevant_keywords": ["图书馆", "数据库", "电子资源", "借阅"],
+    "category": "library"
+  },
+  {
+    "query": "教务",
+    "manual_relevant_keywords": ["教务", "选课", "考试", "本科"],
+    "category": "academic"
+  },
+  {
+    "query": "计算机",
+    "manual_relevant_keywords": ["计算机", "软件工程", "人工智能", "信息"],
+    "category": "department"
+  },
+  {
+    "query": "推免",
+    "manual_relevant_keywords": ["推免", "保研", "推荐免试", "研究生招生"],
+    "category": "admission"
+  },
+  {
+    "query": "就业",
+    "manual_relevant_keywords": ["就业", "招聘", "就业指导", "校园招聘"],
+    "category": "employment"
+  }
+]

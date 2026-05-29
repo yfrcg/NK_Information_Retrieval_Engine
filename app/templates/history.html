@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block title %}搜索历史 · NKU Web Search{% endblock %}
+{% block content %}
+<h1>我的搜索历史</h1>
+
+<section class="profile-box">
+  <h2>我的兴趣画像</h2>
+  {% if profile_rows %}
+    <div class="profile-tags">
+      {% for row in profile_rows %}
+        <span>{{ row.keyword }} · {{ "%.1f"|format(row.weight) }}</span>
+      {% endfor %}
+    </div>
+  {% else %}
+    <p class="summary">暂无画像关键词。登录后搜索、点击结果或打开快照会逐步更新。</p>
+  {% endif %}
+</section>
+
+<section class="profile-box">
+  <h2>最近点击</h2>
+  {% if click_rows %}
+    <table>
+      <thead><tr><th>时间</th><th>查询</th><th>排名</th><th>URL</th></tr></thead>
+      <tbody>
+      {% for row in click_rows %}
+        <tr>
+          <td>{{ row.timestamp }}</td>
+          <td>{{ row.query or '-' }}</td>
+          <td>{{ row.rank_position or '-' }}</td>
+          <td><a href="{{ row.clicked_url or row.url }}" target="_blank">{{ row.title or row.clicked_url or row.url }}</a></td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  {% else %}
+    <p class="summary">暂无点击记录。</p>
+  {% endif %}
+</section>
+
+<table>
+  <thead><tr><th>时间</th><th>查询</th><th>类型</th><th>结果数</th></tr></thead>
+  <tbody>
+  {% for row in rows %}
+    <tr>
+      <td>{{ row.timestamp }}</td>
+      <td><a href="/search?q={{ row.query|urlquote }}&query_type={{ row.query_type }}">{{ row.query }}</a></td>
+      <td>{{ row.query_type }}</td>
+      <td>{{ row.result_count }}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endblock %}

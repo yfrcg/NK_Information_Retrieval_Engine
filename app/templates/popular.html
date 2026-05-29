@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}热门搜索 · NKU Web Search{% endblock %}
+{% block content %}
+<h1>热门搜索词</h1>
+<table>
+  <thead><tr><th>查询</th><th>类型</th><th>次数</th><th>最近时间</th></tr></thead>
+  <tbody>
+  {% for row in rows %}
+    <tr>
+      <td><a href="/search?q={{ row.query|urlquote }}&query_type={{ row.query_type }}">{{ row.query }}</a></td>
+      <td>{{ row.query_type }}</td>
+      <td>{{ row.count }}</td>
+      <td>{{ row.last_time }}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endblock %}

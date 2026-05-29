@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980">
+  <defs>
+    <style>
+      .bg { fill: #fbf8fd; }
+      .title { font: 700 38px "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; fill: #4b006b; }
+      .subtitle { font: 400 18px "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; fill: #5f5368; }
+      .band-title { font: 700 22px "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; fill: #2e1736; }
+      .box-title { font: 700 20px "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; fill: #1e1425; }
+      .box-text { font: 400 16px "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; fill: #51465a; }
+      .small { font: 400 14px "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; fill: #6d6175; }
+      .pill-text { font: 700 15px "Microsoft YaHei", "Noto Sans CJK SC", Arial, sans-serif; fill: #5a0878; }
+      .box { fill: #ffffff; stroke: #d8c8df; stroke-width: 2; rx: 14; }
+      .box-soft { fill: #f3e9f6; stroke: #d9b9e5; stroke-width: 2; rx: 14; }
+      .box-blue { fill: #eef8fa; stroke: #a8dbe4; stroke-width: 2; rx: 14; }
+      .box-green { fill: #eef8f2; stroke: #a8d9ba; stroke-width: 2; rx: 14; }
+      .box-yellow { fill: #fff8e8; stroke: #ead28f; stroke-width: 2; rx: 14; }
+      .box-red { fill: #fff1f1; stroke: #ebb1b1; stroke-width: 2; rx: 14; }
+      .band { fill: #ffffff; stroke: #e3d7e8; stroke-width: 2; rx: 20; }
+      .arrow { stroke: #6b1b83; stroke-width: 3; fill: none; marker-end: url(#arrowHead); }
+      .arrow-soft { stroke: #9b68aa; stroke-width: 2.5; fill: none; marker-end: url(#arrowHeadSoft); stroke-dasharray: 8 7; }
+      .divider { stroke: #e8ddea; stroke-width: 2; }
+      .pill { fill: #f5e6f8; stroke: #d3b5dc; stroke-width: 1.5; rx: 16; }
+    </style>
+    <marker id="arrowHead" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#6b1b83"/>
+    </marker>
+    <marker id="arrowHeadSoft" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#9b68aa"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1600" height="980"/>
+
+  <text class="title" x="70" y="70">南开大学校内资源搜索引擎系统架构</text>
+  <text class="subtitle" x="72" y="104">面向 nankai.edu.cn 公开网页与附件资源的抓取、索引、检索、排序、个性化与推荐流程</text>
+
+  <rect class="band" x="70" y="135" width="1460" height="155"/>
+  <text class="band-title" x="100" y="175">数据采集层</text>
+  <rect class="box-blue" x="100" y="195" width="270" height="70"/>
+  <text class="box-title" x="120" y="224">Seed URL / Frontier</text>
+  <text class="box-text" x="120" y="250">站点入口、URL 去重、断点续爬</text>
+  <rect class="box-blue" x="425" y="195" width="270" height="70"/>
+  <text class="box-title" x="445" y="224">礼貌爬虫</text>
+  <text class="box-text" x="445" y="250">域名限制、robots、delay、失败记录</text>
+  <rect class="box-blue" x="750" y="195" width="270" height="70"/>
+  <text class="box-title" x="770" y="224">网页与附件解析</text>
+  <text class="box-text" x="770" y="250">HTML、PDF、DOCX、XLSX 等</text>
+  <rect class="box-blue" x="1075" y="195" width="270" height="70"/>
+  <text class="box-title" x="1095" y="224">快照保存</text>
+  <text class="box-text" x="1095" y="250">data/snapshots HTML 历史副本</text>
+
+  <path class="arrow" d="M370 230 H425"/>
+  <path class="arrow" d="M695 230 H750"/>
+  <path class="arrow" d="M1020 230 H1075"/>
+
+  <rect class="band" x="70" y="330" width="1460" height="165"/>
+  <text class="band-title" x="100" y="370">数据存储与清洗层</text>
+  <rect class="box-green" x="100" y="392" width="290" height="75"/>
+  <text class="box-title" x="120" y="421">结构化抓取结果</text>
+  <text class="box-text" x="120" y="447">data/pages.jsonl</text>
+  <rect class="box-green" x="445" y="392" width="290" height="75"/>
+  <text class="box-title" x="465" y="421">去重清洗</text>
+  <text class="box-text" x="465" y="447">URL、标题、正文 hash 去重</text>
+  <rect class="box-green" x="790" y="392" width="290" height="75"/>
+  <text class="box-title" x="810" y="421">链接分析</text>
+  <text class="box-text" x="810" y="447">入链统计、简化 PageRank</text>
+  <rect class="box-green" x="1135" y="392" width="290" height="75"/>
+  <text class="box-title" x="1155" y="421">用户与日志库</text>
+  <text class="box-text" x="1155" y="447">SQLite：用户、查询、点击、画像</text>
+
+  <path class="arrow" d="M1210 265 V320 H245 V392"/>
+  <path class="arrow" d="M390 430 H445"/>
+  <path class="arrow" d="M735 430 H790"/>
+
+  <rect class="band" x="70" y="535" width="1460" height="155"/>
+  <text class="band-title" x="100" y="575">索引与检索服务层</text>
+  <rect class="box-yellow" x="100" y="595" width="285" height="70"/>
+  <text class="box-title" x="120" y="624">Elasticsearch 索引</text>
+  <text class="box-text" x="120" y="650">nku_pages：标题、正文、锚文本、分类</text>
+  <rect class="box-yellow" x="445" y="595" width="285" height="70"/>
+  <text class="box-title" x="465" y="624">查询路由</text>
+  <text class="box-text" x="465" y="650">普通、短语、通配、文档、时效意图</text>
+  <rect class="box-yellow" x="790" y="595" width="285" height="70"/>
+  <text class="box-title" x="810" y="624">查询扩展</text>
+  <text class="box-text" x="810" y="650">领域同义词、扩展词权重、no_expand</text>
+  <rect class="box-yellow" x="1135" y="595" width="285" height="70"/>
+  <text class="box-title" x="1155" y="624">BM25 召回</text>
+  <text class="box-text" x="1155" y="650">Top100 候选结果与高亮片段</text>
+
+  <path class="arrow" d="M735 467 V515 H242 V595"/>
+  <path class="arrow-soft" d="M935 467 V595"/>
+  <path class="arrow" d="M385 630 H445"/>
+  <path class="arrow" d="M730 630 H790"/>
+  <path class="arrow" d="M1075 630 H1135"/>
+
+  <rect class="band" x="70" y="730" width="1460" height="145"/>
+  <text class="band-title" x="100" y="770">排序、推荐与展示层</text>
+  <rect class="box-soft" x="100" y="790" width="285" height="60"/>
+  <text class="box-title" x="120" y="816">二阶段重排</text>
+  <text class="box-text" x="120" y="840">标题、锚文本、正文、链接、时效、分类</text>
+  <rect class="box-soft" x="445" y="790" width="285" height="60"/>
+  <text class="box-title" x="465" y="816">个性化画像</text>
+  <text class="box-text" x="465" y="840">兴趣标签、搜索历史、点击反馈</text>
+  <rect class="box-soft" x="790" y="790" width="285" height="60"/>
+  <text class="box-title" x="810" y="816">推荐服务</text>
+  <text class="box-text" x="810" y="840">搜索联想、相关推荐、关键词回退</text>
+  <rect class="box-soft" x="1135" y="790" width="285" height="60"/>
+  <text class="box-title" x="1155" y="816">Web 前端</text>
+  <text class="box-text" x="1155" y="840">搜索、高级检索、历史、快照、概览</text>
+
+  <path class="arrow" d="M1278 665 V705 H242 V790"/>
+  <path class="arrow-soft" d="M1280 467 V760 H588 V790"/>
+  <path class="arrow" d="M385 820 H445"/>
+  <path class="arrow" d="M730 820 H790"/>
+  <path class="arrow" d="M1075 820 H1135"/>
+
+  <rect class="box-red" x="70" y="900" width="1460" height="48"/>
+  <text class="box-title" x="100" y="931">用户流程：</text>
+  <text class="box-text" x="205" y="931">输入查询 → 查询路由与扩展 → ES 召回 → 二阶段重排 → 结果页展示 → 点击 / 快照 / 推荐 → 画像与日志更新</text>
+
+  <rect class="pill" x="1100" y="50" width="105" height="32"/>
+  <text class="pill-text" x="1120" y="72">FastAPI</text>
+  <rect class="pill" x="1220" y="50" width="145" height="32"/>
+  <text class="pill-text" x="1240" y="72">Elasticsearch</text>
+  <rect class="pill" x="1380" y="50" width="80" height="32"/>
+  <text class="pill-text" x="1400" y="72">SQLite</text>
+</svg>
