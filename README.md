@@ -61,26 +61,6 @@ python scripts/create_index.py
 python scripts/index_pages.py
 ```
 
-## 报告与截图材料
-
-报告文档和截图资产位于 `report/`：
-
-- `report/南开大学公开信息资源垂直搜索引擎说明文档.docx`：实验说明文档，已按评分点预留截图位置。
-- `report/README_REPORT.md`：报告正文的 Markdown 版本。
-- `report/assets/system-architecture.svg`：系统架构图。
-- `report/assets/`：前端页面和概念图截图。
-
-建议截图内容：
-
-1. 网页抓取统计：`data/crawl_stats.json` 或 `python scripts/stats.py` 输出。
-2. 索引构建：`create_index.py`、`index_pages.py` 输出或 Elasticsearch 文档数量。
-3. 查询服务：普通、文档、短语、通配、查询日志、网页快照。
-4. 个性化查询：登录用户画像、历史记录、排序对比。
-5. 个性化推荐：搜索联想或相关推荐。
-6. 动态查询路由：结果页右侧 `Query Intelligence` 和 `Ranking Weights`。
-7. 受控查询扩展：搜索 `奖学金`，展示 `助学金`、`资助`、`评定`、`评审` 等扩展词。
-8. 链接分析：`python scripts/compute_link_score.py` 的 `Top link_score` 输出。
-9. 评测结果：`python scripts/evaluate.py` 或 `data/eval_results.json` 摘要。
 
 ## 真实数据处理
 
@@ -135,16 +115,6 @@ python scripts/evaluate.py
 
 并保存 `data/eval_results.json`。
 
-## 演示建议
-
-1. 搜索 `实验室`，观察查询路由、扩展词、分类、摘要高亮和排序解释。
-2. 搜索 `奖学金`，观察扩展词 `助学金`、`资助`、`评定`。
-3. 选择“文档查询”，搜索 `招生` 或 `奖学金`，验证只返回 `pdf/doc/docx/xls/xlsx`。
-4. 输入 `"南开大学"` 做短语查询。
-5. 输入 `计?` 或 `温*` 做通配查询。
-6. 登录后点击若干结果，再进入“我的历史”，查看搜索历史、兴趣画像和最近点击。
-7. 注册两个不同兴趣用户，搜索同一关键词，比较画像分和排序差异。
-8. 运行 `python scripts/evaluate.py`，展示消融评测 Markdown 表格。
 
 ## 常见问题
 
